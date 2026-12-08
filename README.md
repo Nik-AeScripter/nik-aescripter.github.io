@@ -38,4 +38,4 @@ Replace `assets/img/nikhil.jpg` (keep the name). It shows in a 4:5 frame with `o
 Drop `Nikhil-Dere-Resume.pdf` and `Nikhil-Dere-CV.pdf` into `assets/files/` (exact names).
 
 ## Lottie
-Put the JSON files in `assets/lottie/` named as in `index.html`: `Survey_Design_Banner`, `Survey_Design_Steps`, `Manage_Survey_Banner`, `Qualtrics_Battlecard`, `Release_3.0`, `NPS_Graphs` (each `.json`), then switch the strip on by deleting the two `LOTTIE OFF` comment lines in `index.html`. Missing files are skipped. lottie-web 5.12.2 loads from cdnjs only when needed.
+Put the JSON files in `assets/lottie/` named as in `index.html`: `Survey_Design_Banner`, `Survey_Design_Steps`, `Manage_Survey_Banner`, `Qualtrics_Battlecard`, `Release_3.0`, `NPS_Graphs` (each `.json`), then switch the strip on by deleting the `LOTTIE OFF (start)` and `LOTTIE OFF (end)` lines in `index.html`. Missing files are skipped. lottie-web 5.12.2 loads from cdnjs only when needed.
